@@ -1,0 +1,6 @@
+[
+  {"id":"gdpr","name":"General Data Protection Regulation (GDPR)","citation":"Regulation (EU) 2016/679","url":"https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng","type":"Binding EU regulation","coverage":"Personal data protection"},
+  {"id":"ai-act","name":"Artificial Intelligence Act","citation":"Regulation (EU) 2024/1689","url":"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng","type":"Binding EU regulation","coverage":"AI systems and governance"},
+  {"id":"nis2","name":"NIS2 Directive","citation":"Directive (EU) 2022/2555","url":"https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng","type":"Binding EU directive; transposition and application depend on Member State law","coverage":"Cybersecurity and incident reporting"},
+  {"id":"dora","name":"Digital Operational Resilience Act (DORA)","citation":"Regulation (EU) 2022/2554","url":"https://eur-lex.europa.eu/eli/reg/2022/2554/oj/eng","type":"Binding EU regulation","coverage":"ICT risk and operational resilience in financial entities"}
+]
